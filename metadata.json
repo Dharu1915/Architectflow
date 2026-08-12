@@ -1,0 +1,6 @@
+{
+  "name": "ArQonZ Architect - Design IQ",
+  "description": "AI-powered construction operating system for architects: brief, design, specification, BOQ, value engineering, procurement, and execution.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
